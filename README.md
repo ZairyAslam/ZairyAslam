@@ -1,39 +1,45 @@
-# Zairy Izzul Aslam bin Zaharin
-**Cybersecurity & Computer Forensics Enthusiast | AI Anti-Cheat Developer**
+# Zairy Izzul Aslam bin Zaharin  
+Cybersecurity & Computer Forensics Enthusiast | AI Anti-Cheat Developer  
 
 ---
 
-## 🚀 About Me
-I am a final-year **Bachelor’s in Computer Forensics** student with a passion for **cybersecurity**, **digital forensics**, and **game security**.  
-My recent work focuses on **AI-powered anti-cheat systems** for FPS games, combining player behavior analysis with machine learning to detect cheating in real-time.  
+## 🚀 About Me  
+I am a final-year Bachelor’s in Computer Forensics student with a strong interest in cybersecurity, digital forensics, and game security.  
 
-I aim to build practical security solutions and gain hands-on experience in digital forensics and ethical cybersecurity.
+My recent research project focuses on an **AI-powered anti-cheat system for FPS games**, which analyzes player behavior (aiming, movement, input patterns) to detect suspicious activity. *(This project is not yet published on GitHub but is part of my academic work.)*  
 
----
-
-## 🛠 Skills & Tools
-
-### Programming & Development
-- **Languages:** Python, C#, Java  
-- **Frameworks:** Flask, Unity Engine  
-- **Data Analysis:** Pandas, NumPy  
-
-### Cybersecurity & Forensics
-- **Tools:** Git, Autopsy  
-- **Platforms:** TryHackMe, Hack The Box  
-- **Areas:** Digital Forensics, Security Analysis
+I am passionate about building practical security tools and gaining hands-on experience in digital forensics and ethical cybersecurity.  
 
 ---
 
-## 📌 Featured Project
+## 🛠 Skills & Tools  
 
-### 🔹 AI Anti-Cheat System for FPS Games
-- Developed an **AI-based detection engine** using player behavior data (aiming, movement, input patterns)  
-- Integrated with **Unity** for real-time monitoring and analysis  
-- **Tech stack:** Python (Flask API), Unity C#, Pandas, NumPy
+**Programming & Development**  
+- Python  
+- C# (Unity Engine)  
+- Java  
+
+**Cybersecurity & Forensics**  
+- Nmap  
+- Wireshark  
+- Splunk  
+- Git  
 
 ---
 
-## 📫 Connect With Me
-- **GitHub:** [github.com/ZairyAslam](https://github.com/ZairyAslam)  
-- **Email:** *zairy.private@gmail.com*
+## 📌 Featured Projects  
+
+🔹 **Password Strength & Breach Checker**  
+- Python script that checks password strength and queries the *Have I Been Pwned* API to detect leaked passwords.  
+
+🔹 **Port Scanner**  
+- Lightweight Python-based port scanner to identify open services.  
+
+🔹 **MiniSIEM**  
+- Mock Security Information and Event Management (SIEM) log analyzer built in Python.  
+
+---
+
+## 📫 Connect With Me  
+- **GitHub**: [github.com/ZairyAslam](https://github.com/ZairyAslam)  
+- **Email**: zairy.private@gmail.com  
