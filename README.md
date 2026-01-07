@@ -1,13 +1,17 @@
 # Zairy Izzul Aslam bin Zaharin  
-**Cybersecurity & Computer Forensics Enthusiast | AI Anti-Cheat Developer**  
+**Cybersecurity & Computer Forensics Enthusiast | AI Anti-Cheat Developer | SOC Lab Practitioner**  
 
 ---
 
 ## 🚀 About Me  
+
+🎯 Career Goal: SOC Analyst / Cybersecurity Intern with a focus on monitoring, detection, and incident response.
+
 I am a final-year **Bachelor’s in Computer Forensics** student with a passion for **cybersecurity, digital forensics, and game security**.  
+
 My academic research focuses on an **AI-powered anti-cheat system** for FPS games, analyzing player behavior with machine learning to detect cheating.  
 
-Alongside research, I am developing practical skills for a career in a **Security Operations Center (SOC)** — working with tools, scripts, and analysis methods for threat detection and incident response.  
+Alongside research, I am building **hands-on SOC skills** through personal labs and practical projects — working with SIEM tools, log analysis, vulnerability detection, and incident response workflows.  
 
 ---
 
@@ -26,14 +30,24 @@ Alongside research, I am developing practical skills for a career in a **Securit
 
 ---
 
+**Core Security Concepts**  
+SIEM Tools | SOC Operations | Incident Response | Security Monitoring | Linux | Digital Forensics
+
+---
+
 ## 📌 Featured Projects  
+
+🔹 **SOC Homelab – ELK Stack & Fleet Server** *(Work in Progress)*  
+- Built a personal **SOC lab** to simulate real-world security operations and incident response.  
+- Centralized telemetry from multiple virtual machines using Elastic Stack to monitor authentication logs, system events, and network activity.  
+- Practiced alert triage, vulnerability identification, and simulated investigations.  
 
 🔹 **AI Anti-Cheat System for FPS Games**  
 *Academic project (not on GitHub)* — Developed an AI-based detection engine using player behavior data (aiming, movement, input patterns).  
 Integrated with Unity for real-time monitoring and analysis.  
 
 🔹 **MiniSIEM – Mock Security Information and Event Management**  
-Python-based log analyzer simulating SOC workflows: log parsing, basic alerting, and threat detection.  
+Python-based log analyzer simulating SOC workflows including log parsing, rule-based alerting, and basic threat detection.  
 
 🔹 **Port Scanner**  
 Lightweight Python-based port scanner for reconnaissance and network testing.  
@@ -44,5 +58,6 @@ Python script that evaluates password security and checks exposure via the *Have
 ---
 
 ## 📫 Connect With Me  
-- GitHub: [github.com/ZairyAslam](https://github.com/ZairyAslam)  
-- Email: zairy.private@gmail.com  
+[![GitHub](https://img.shields.io/badge/GitHub-ZairyAslam-181717?style=flat&logo=github)](https://github.com/ZairyAslam)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ZairyAslam-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/zairyaslam/)  
+📧 zairy.private@gmail.com  
