@@ -38,9 +38,9 @@ SIEM Tools | SOC Operations | Incident Response | Security Monitoring | Linux | 
 ## 📌 Featured Projects  
 
 🔹 **SOC Homelab – ELK Stack & Fleet Server** *(Work in Progress)*  
-- Built a personal **SOC lab** to simulate real-world security operations and incident response.  
-- Centralized telemetry from multiple virtual machines using Elastic Stack to monitor authentication logs, system events, and network activity.  
-- Practiced alert triage, vulnerability identification, and simulated investigations.  
+Built a personal **SOC lab** to simulate real-world security operations and incident response.  
+Centralized telemetry from multiple virtual machines using Elastic Stack to monitor authentication logs, system events, and network activity. 
+Practiced alert triage, vulnerability identification, and simulated investigations.  
 
 🔹 **AI Anti-Cheat System for FPS Games**  
 *Academic project (not on GitHub)* — Developed an AI-based detection engine using player behavior data (aiming, movement, input patterns).  
