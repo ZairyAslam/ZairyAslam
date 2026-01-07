@@ -23,11 +23,13 @@ Alongside research, I am building **hands-on SOC skills** through personal labs 
 ![Unity](https://img.shields.io/badge/Unity-100000?style=flat&logo=unity&logoColor=white)  
 
 **Cybersecurity & Forensics**  
+![ELK Stack](https://img.shields.io/badge/ELK%20Stack-005571?style=flat&logo=elastic&logoColor=white)  
+![Elastic Fleet](https://img.shields.io/badge/Elastic%20Fleet-005571?style=flat&logo=elastic&logoColor=white)  
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)  
 ![Nmap](https://img.shields.io/badge/Nmap-004F9F?style=flat&logo=gnu-privacy-guard&logoColor=white)  
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)  
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)  
-
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+ 
 ---
 
 **Core Security Concepts**  
